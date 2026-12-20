@@ -1,0 +1,14 @@
+app-files:
+- files\app.bin
+- files\cfg_tool.bin
+base-offset: 4096
+chip-key: 45413
+entry-point: 31457568
+format: jl-new-fw
+res-files:
+- files\tone
+- files\eq_cfg_hw.bin
+- files\eq_cfg_hw1.bin
+spl:
+  compressed: false
+  file: top\uboot.boot

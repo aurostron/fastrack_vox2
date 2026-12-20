@@ -1,0 +1,42 @@
+# OS / firmware images and vendor material
+*.apk
+*.xapk
+*.apkm
+*.aab
+*.aar
+*.jar
+*.dex
+*.odex
+*.vdex
+*.tar.gz
+*.tgz
+
+# Vendor SDK sources / decompiled output
+crpblelib*/
+plugin_*/
+base.apk
+classes.jar
+
+# Local RE workspace and scratch files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.log
+*.tmp
+*.bak
+*.orig
+temp/
+scratch/
+old/
+_*/
+
+# Raw USB / UBOOT working files
+*.E01
+*.dd
+
+# Personal notes and private workspace
+private/
+notes/
+walkthrough.md
+MODING_GUIDE.md

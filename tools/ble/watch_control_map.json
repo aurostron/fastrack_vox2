@@ -1,0 +1,49 @@
+{
+  "62:00": {
+    "type": "keydown",
+    "value": "space"
+  },
+  "62:ff": {
+    "type": "keyup",
+    "value": "space"
+  },
+  "67:00": {
+    "type": "media",
+    "value": "playpause"
+  },
+  "67:01": {
+    "type": "media",
+    "value": "prevtrack"
+  },
+  "67:02": {
+    "type": "media",
+    "value": "nexttrack"
+  },
+  "67:03": {
+    "type": "key",
+    "value": "escape"
+  },
+  "67:04": {
+    "type": "media",
+    "value": "volumeup"
+  },
+  "67:05": {
+    "type": "media",
+    "value": "volumedown"
+  },
+  "67:06": {
+    "type": "media",
+    "value": "playpause"
+  },
+  "67:07": {
+    "type": "media",
+    "value": "playpause"
+  },
+  "35:": {
+    "type": "hotkey",
+    "value": [
+      "win",
+      "l"
+    ]
+  }
+}
